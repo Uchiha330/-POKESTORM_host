@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100b1d">
+<title>POKESTORM HOST — Painel</title>
+<style>
+:root{--bg:#100b1d;--panel:#1a1329;--panel2:#211936;--line:#34264c;--text:#f5f0ff;--muted:#a99cbd;--purple:#a879ff;--pink:#d06bff;--green:#54d69a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#382052 0,transparent 35%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+.layout{min-height:100vh;display:grid;grid-template-columns:245px 1fr}.sidebar{padding:25px 18px;background:#130e20;border-right:1px solid var(--line)}.brand{font-weight:900;font-size:21px;letter-spacing:1.5px;color:#d5baff}.brand small{display:block;font-size:10px;letter-spacing:3px;color:var(--muted);margin-top:3px}.nav{margin-top:38px}.nav a{display:block;padding:12px 14px;margin:5px 0;border-radius:10px;color:var(--muted);text-decoration:none}.nav a.active,.nav a:hover{background:#2a1c40;color:#fff}.side-note{margin-top:45px;padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:12px;line-height:1.5}
+main{padding:30px;max-width:1250px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:28px}.eyebrow{color:var(--purple);font-size:11px;font-weight:800;letter-spacing:2px}.top h1{font-size:27px;margin:5px 0}.muted{color:var(--muted)}.pill{border:1px solid #594276;background:#281b3b;color:#d9c4ff;border-radius:99px;padding:7px 11px;font-size:12px}
+.notice{border:1px solid #674d8a;background:#251a35;border-radius:13px;padding:14px 16px;color:#d9c9ef;margin-bottom:22px;line-height:1.5}.notice b{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:22px}.card{background:linear-gradient(145deg,#211832,#191326);border:1px solid var(--line);border-radius:15px;padding:19px}.stat-label{font-size:12px;color:var(--muted)}.stat-value{font-size:29px;font-weight:800;margin-top:8px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:25px 0 13px}.section-head h2{font-size:17px;margin:0}.server{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}.server-title{font-size:18px;font-weight:750}.server-meta{color:var(--muted);font-size:13px;margin-top:6px}.status{color:#f2c879;font-size:11px;font-weight:800;letter-spacing:1px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.btn{border:1px solid #594276;background:#302044;color:#fff;border-radius:9px;padding:10px 14px;font-weight:650;cursor:pointer}.btn.primary{background:linear-gradient(110deg,#8052d6,#a65bd1);border:0}.btn:active{transform:scale(.98)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.feature{min-height:120px}.feature h3{margin:0 0 8px;font-size:15px}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}.tag{display:inline-block;margin-top:13px;color:#cdb5ff;background:#302044;border-radius:6px;padding:4px 8px;font-size:11px}
+footer{padding:25px 0;color:#786b8d;font-size:11px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.sidebar{padding:17px;border-right:0;border-bottom:1px solid var(--line)}.nav{display:flex;overflow:auto;margin-top:17px;gap:5px}.nav a{white-space:nowrap;margin:0}.side-note{display:none}main{padding:20px 15px}.stats{grid-template-columns:1fr 1fr}.stats .card:last-child{grid-column:span 2}.server{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.top h1{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand">POKESTORM<small>HOSTING PANEL</small></div>
+  <nav class="nav">
+    <a class="active" href="#inicio">▦　Visão geral</a>
+    <a href="#servidores">▣　Servidores</a>
+    <a href="#addons">◇　Addons</a>
+    <a href="#usuarios">♙　Usuários</a>
+  </nav>
+  <div class="side-note">PAINEL EM DESENVOLVIMENTO<br>Esta versão é apenas a interface demonstrativa. Ainda não controla servidores reais.</div>
+</aside>
+<main id="inicio">
+  <div class="top"><div><div class="eyebrow">CENTRAL DE CONTROLE</div><h1>Visão geral</h1><div class="muted">Bem-vindo à sua POKESTORM HOST.</div></div><span class="pill">● MODO DEMONSTRAÇÃO</span></div>
+  <div class="notice"><b>Primeira versão criada!</b> Este painel é a parte visual. Para iniciar/parar mundos Bedrock de verdade, depois conectaremos uma máquina e uma API segura. Não coloque senhas ou tokens aqui.</div>
+  <div class="stats">
+    <div class="card"><div class="stat-label">SERVIDORES CADASTRADOS</div><div class="stat-value">01</div></div>
+    <div class="card"><div class="stat-label">JOGADORES ONLINE</div><div class="stat-value">—</div></div>
+    <div class="card"><div class="stat-label">ESTADO DA HOST</div><div class="stat-value" style="font-size:19px;color:#f2c879">Aguardando máquina</div></div>
+  </div>
+  <div class="section-head" id="servidores"><h2>Meus servidores</h2><span class="pill">BEDROCK</span></div>
+  <section class="card server">
+    <div><div class="server-title">Pokestorm</div><div class="server-meta">Minecraft Bedrock · Pokémon · Limite desejado: 20 jogadores</div><div class="status">● NÃO CONECTADO A UMA MÁQUINA</div>
+    <div class="actions"><button class="btn primary" onclick="demo()">▶ Iniciar</button><button class="btn" onclick="demo()">■ Parar</button><button class="btn" onclick="demo()">↻ Reiniciar</button></div></div>
+    <div class="pill">DEMO</div>
+  </section>
+  <div class="section-head" id="addons"><h2>Gerenciador de addons</h2></div>
+  <div class="grid2">
+    <section class="card feature"><h3>◇ Pacotes de comportamento</h3><p>Área planejada para enviar e organizar Behavior Packs do seu addon Pokémon.</p><span class="tag">EM DESENVOLVIMENTO</span></section>
+    <section class="card feature"><h3>◇ Pacotes de recursos</h3><p>Área planejada para Resource Packs, texturas e arquivos de mídia.</p><span class="tag">EM DESENVOLVIMENTO</span></section>
+  </div>
+  <div class="section-head" id="usuarios"><h2>Usuários e permissões</h2></div>
+  <section class="card feature"><h3>♙ Administrador principal</h3><p>Você será o administrador. O convite de amigos e os níveis de acesso serão implementados quando houver autenticação segura no backend.</p><span class="tag">AINDA SEM LOGIN REAL</span></section>
+  <footer>POKESTORM HOST · Painel inicial · Não conectado a servidores reais.</footer>
+</main>
+</div>
+<script>
+function demo(){alert("Modo demonstração: este botão ainda não controla um servidor. A conexão real será configurada na próxima etapa.");}
+</script>
+</body></html>
